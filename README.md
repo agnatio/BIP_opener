@@ -14,13 +14,17 @@ These files are standard ZIP archives containing XML data models, report templat
 
 ## Screenshots
 
-![Right-click context menu on .xdoz file](screenshots/context-menu.png)
+### Right-click context menu
+![Right-click on .xdmz file showing BIP: Open Archive](screenshots/context-menu.png)
 
-![Command palette — BIP: Open Archive](screenshots/command-palette.png)
+### File picker for multi-file archives
+![Quick pick showing 4 files inside a data model archive](screenshots/file-picker.png)
 
-![Quick pick file selector for multi-file archives](screenshots/file-picker.png)
+### Extracted files in Explorer
+![.bip-extracted folder with data model contents](screenshots/extracted-folder.png)
 
-![Extracted XML content open in editor](screenshots/extracted-content.png)
+### Extracted content open in editor
+![All files opened in tabs with XML data model visible](screenshots/extracted-content.png)
 
 ## Install
 
