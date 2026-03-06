@@ -1,0 +1,6 @@
+.gitignore
+.vscode/
+src/
+tsconfig.json
+*.vsix
+.bip-extracted/

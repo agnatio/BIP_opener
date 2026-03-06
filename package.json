@@ -1,0 +1,48 @@
+{
+  "name": "bip-archive-viewer",
+  "displayName": "BIP Archive Viewer",
+  "description": "View contents of BI Publisher .xdoz and .xdmz archives",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:xml",
+    "workspaceContains:**/*.xdoz",
+    "workspaceContains:**/*.xdmz"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "bipArchive.open",
+        "title": "BIP: Open Archive"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "bipArchive.open",
+          "when": "resourceExtname == .xdoz || resourceExtname == .xdmz",
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.10"
+  }
+}
