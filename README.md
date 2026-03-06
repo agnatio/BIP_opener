@@ -12,6 +12,16 @@ These files are standard ZIP archives containing XML data models, report templat
 - Multi-file archives show a file picker
 - Extracts to a `.bip-extracted/` folder next to the archive
 
+## Screenshots
+
+![Right-click context menu on .xdoz file](screenshots/context-menu.png)
+
+![Command palette — BIP: Open Archive](screenshots/command-palette.png)
+
+![Quick pick file selector for multi-file archives](screenshots/file-picker.png)
+
+![Extracted XML content open in editor](screenshots/extracted-content.png)
+
 ## Install
 
 Download the `.vsix` from [Releases](../../releases), then:
